@@ -20,7 +20,7 @@ function Portfolio() {
             </div>
             <div className="work-block-img">
               <img
-                src={require("../../Assets/images/expo.png")}
+                src={require("../../assets/images/expo.png")}
                 alt="giff"
                 height="85%"
               />
@@ -37,7 +37,7 @@ function Portfolio() {
               }}
             >
               <img
-                src={require("../../Assets/images/aware.png")}
+                src={require("../../assets/images/aware.png")}
                 alt="giff"
                 height="85%"
               />
@@ -70,7 +70,7 @@ function Portfolio() {
               style={{ backgroundColor: "rgba(0, 107, 115, 0.6)" }}
             >
               <img
-                src={require("../../Assets/images/cyb.png")}
+                src={require("../../assets/images/cyb.png")}
                 alt="giff"
                 height="85%"
               />
@@ -87,7 +87,7 @@ function Portfolio() {
               }}
             >
               <img
-                src={require("../../Assets/images/marg.png")}
+                src={require("../../assets/images/marg.png")}
                 alt="giff"
                 height="85%"
               />

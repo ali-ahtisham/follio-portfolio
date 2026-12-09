@@ -1,0 +1,25 @@
+.portfolio-site section { scroll-margin-top: 1rem; }
+.portfolio-site :focus-visible { outline: 3px solid #f84153; outline-offset: 4px; }
+.navbar-Links { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: center; }
+.navbar-Links a { color: inherit; text-decoration: none; padding-block: .35rem; }
+.navbar-Links a:hover, .navbar-Links a:focus-visible { color: #f84153; }
+.Action-Btn a, .contact-btn a {
+  display: inline-block;
+  background: #f84153;
+  border-radius: 6px;
+  color: #111;
+  font-weight: 700;
+  padding: .55rem 1rem;
+  text-decoration: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html { scroll-behavior: smooth; }
+  .section-Content-Wrap { animation: hero-enter 450ms ease-out both; }
+  .work-block-one, .Action-Btn a, .contact-btn a { transition: transform 180ms ease; }
+  .work-block-one:hover, .Action-Btn a:hover, .contact-btn a:hover { transform: translateY(-3px); }
+  @keyframes hero-enter {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+}

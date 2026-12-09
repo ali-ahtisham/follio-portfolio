@@ -1,14 +1,14 @@
 import React from "react";
 import "./Styles.css";
-import { FaQuoteRight, FaUserAstronaut, FaQuoteLeft } from "react-icons/fa";
+import { FaQuoteRight, FaUserAstronaut } from "react-icons/fa";
 
 function Testimonial() {
   return (
     <div className="Container">
       <div className="inner-Block">
         <img
-          src={require("../../Assets/images/wav2.svg").default}
-          alt="svgerror"
+          src={require("../../assets/images/wav2.svg").default}
+          alt=""
           height="98%"
           width="100%"
         />

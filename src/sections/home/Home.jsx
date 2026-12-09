@@ -16,16 +16,15 @@ function Home() {
             <FaQuinscape color="#f84153" size={42} />{" "}
             <h1 className="nav-Title">Follio</h1>
           </div>
-          <div className="navbar-Links">
-            <button style={{color:"#f84153", fontWeight:600, borderBottom:"2px solid #f84153"}}>Home</button>
-            <button>About</button>
-            <button>Portfolio</button>
-            <button>Pages</button>
-            <button>Blog</button>
-            <button>Contact</button>
-          </div>
+          <nav className="navbar-Links" aria-label="Main navigation">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#work">Portfolio</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#contact">Contact</a>
+          </nav>
           <div className="Action-Btn">
-            <button>Lets Talk !</button>
+            <a href="#contact">Let's Talk!</a>
           </div>
         </div>
         <div className="section-Wrap">
@@ -49,14 +48,14 @@ function Home() {
 
           <div className="section-image-wrap">
             <img
-              src={require("../../Assets/images/circle.svg").default}
-              alt="mysvg"
+              src={require("../../assets/images/circle.svg").default}
+              alt=""
               className="image-design"
             />
             <div className="image-absolute">
               <img
-                src={require("../../Assets/images/man.png")}
-                alt="mypng"
+                src={require("../../assets/images/man.png")}
+                alt="Portrait used in the Follio demo"
                 height="98%"
                 width="100%"
               />

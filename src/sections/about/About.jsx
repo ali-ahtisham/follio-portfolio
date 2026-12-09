@@ -20,8 +20,8 @@ function About() {
         <div className="Content-Section">
           <div className="image-Wrap">
             <img
-              src={require("../../Assets/images/arab.gif")}
-              alt="svgsec"
+              src={require("../../assets/images/arab.gif")}
+              alt=""
               height="98%"
               width="98%"
             />
@@ -39,7 +39,7 @@ function About() {
               'Content here.
             </div>
             <div className="contact-btn">
-              <button>Lets Talk</button>
+              <a href="#contact">Let's Talk</a>
             </div>
           </div>
         </div>
